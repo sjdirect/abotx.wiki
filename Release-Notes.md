@@ -1,4 +1,7 @@
 ### Release Notes ###
+  * [v2.1.6](https://www.nuget.org/packages/AbotX/2.1.6) released 2020-04-24
+    * Minor fix to javascript rendering
+    * Updated Abot2 dependency to the latest version 2.0.55 (Charset encoding fix)
   * [v2.1.1](https://www.nuget.org/packages/AbotX/2.1.1) released 2020-01-18
     * Now targeting .NET Standard 2.0 
   * [v1.3.73](https://www.nuget.org/packages/AbotX/1.3.73) released 2018-02-08
