@@ -1,4 +1,6 @@
 ### Release Notes ###
+  * [v2.1.12](https://www.nuget.org/packages/AbotX/2.1.12) released 2021-04-12
+    * .NET 5 support
   * [v2.1.7](https://www.nuget.org/packages/AbotX/2.1.7) released 2020-05-03
     * Major ParallelCrawlerEngine bug fix. Fixed issue with parallel crawls ending early.
   * [v2.1.6](https://www.nuget.org/packages/AbotX/2.1.6) released 2020-04-24
